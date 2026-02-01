@@ -1,0 +1,15 @@
+[
+  {"user_id":"u1","event_time":"2026-01-29T10:15:00","event_type":"login"},
+{"user_id":"u2","event_time":"2026-01-29T10:16:10","event_type":"login"},
+{"user_id":"u3","event_time":"2026-01-29T10:17:45","event_type":"login"},
+{"user_id":"u1","event_time":"2026-01-29T11:05:30","event_type":"click"},
+{"user_id":"u4","event_time":"2026-01-29T11:20:00","event_type":"login"},
+{"user_id":"u2","event_time":"2026-01-29T12:01:00","event_type":"logout"},
+
+{"user_id":"u1","event_time":"2026-01-30T09:10:00","event_type":"login"},
+{"user_id":"u5","event_time":"2026-01-30T09:12:30","event_type":"login"},
+{"user_id":"u6","event_time":"2026-01-30T09:18:00","event_type":"click"},
+{"user_id":"u2","event_time":"2026-01-30T09:25:00","event_type":"login"},
+{"user_id":"u3","event_time":"2026-01-30T10:05:45","event_type":"login"}
+
+]
