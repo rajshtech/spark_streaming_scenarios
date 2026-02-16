@@ -1,6 +1,4 @@
-from tkinter.ttk import Treeview
-
-from pyspark.sql.connect.session import SparkSession
+from pyspark.sql import SparkSession
 from pyspark.sql.functions import col, window, avg
 from pyspark.sql.types import StructType, StructField, StringType, TimestampType
 
